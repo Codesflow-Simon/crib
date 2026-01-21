@@ -1,0 +1,6 @@
+# Requirements for Cribbage Game
+# No external dependencies required for running - uses only Python standard library
+
+# Development dependencies (optional, for testing)
+pytest>=7.0.0
+pytest-cov>=4.0.0  # For code coverage reports
